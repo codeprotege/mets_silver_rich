@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import content from "../content/site-copy.json";
+import { getLang } from "../utils/lang.js";
+
+const lang = getLang(Astro.url);
+const t = content.content[lang];
+---
+<BaseLayout title={t.faq.title}>
+  <section class="section">
+    <div class="container">
+      <h2>{t.faq.title}</h2>
+      <div class="grid cols-2" style="margin-top: 20px;">
+        {t.faq.items.map((item) => (
+          <div class="card">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

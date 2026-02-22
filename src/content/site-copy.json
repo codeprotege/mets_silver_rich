@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "brand": {
+      "zh": "METS 代謝重塑系統",
+      "en": "METS Metabolic Remodeling System"
+    },
+    "tagline": {
+      "zh": "數據驅動的跨界增長方案，打造專業醫療級健康管理中心",
+      "en": "A data-driven, cross-industry growth system for medical-grade wellness management"
+    }
+  },
+  "placeholders": {
+    "email": "hello@example.com",
+    "phone": "+852 0000 0000",
+    "city": "Hong Kong"
+  },
+  "content": {
+    "zh": {
+      "nav": {
+        "home": "首頁",
+        "program": "課程與系統",
+        "partner": "合作夥伴",
+        "faq": "常見問題",
+        "contact": "聯絡"
+      },
+      "cta": {
+        "primary": "預約一對一諮詢",
+        "secondary": "了解合作方案"
+      },
+      "home": {
+        "hero_title": "METS 代謝重塑系統",
+        "hero_subtitle": "以科學與數據為核心，協助美容、健身、瑜伽產業建立可量化成果的 6 週代謝管理方案。",
+        "highlights": [
+          {
+            "title": "四大技術模組",
+            "desc": "M/E/T/S 模組化 SOP，從代謝啟動到數據驗證。"
+          },
+          {
+            "title": "雙軌並行效果",
+            "desc": "內調 + 外塑同步，1 + 1 > 2，效果優於單一療程。"
+          },
+          {
+            "title": "6 週有據可循",
+            "desc": "初始檢測 + 6 週對比報告，讓成果可視、可驗證。"
+          }
+        ]
+      },
+      "program": {
+        "title": "課程與系統介紹",
+        "intro": "METS 以代謝症候群科學介入為核心，提供標準化流程與營養方案，協助客戶在 6 週內完成可量化的健康轉化。",
+        "modules": [
+          {
+            "key": "M",
+            "title": "Metabolic 代謝重啟",
+            "desc": "穩定血糖，將身體切換至燃脂模式。"
+          },
+          {
+            "key": "E",
+            "title": "Essential 精準營養",
+            "desc": "提供細胞修復所需的關鍵營養組合。"
+          },
+          {
+            "key": "T",
+            "title": "Timing 時機管控",
+            "desc": "嚴格執行生理時鐘進食，起床 1hr 內必飲。"
+          },
+          {
+            "key": "S",
+            "title": "Science 數據實證",
+            "desc": "以驗身報告為公信力標準，前後對比可視化。"
+          }
+        ],
+        "data_proof": [
+          "啟動前建立初始血液指標檔案（如三高、肝指數）",
+          "6 週後產出對比報告，量化健康轉化",
+          "標準化初始紀錄表與每日進度檢查表"
+        ],
+        "product_title": "專業營養模組（產品方案）",
+        "product_list": [
+          "R3 推薦套組（高纖粉）",
+          "GC Control（葡安素）",
+          "Proflex 蛋白粉",
+          "活力綜合維他命",
+          "暢益生益生菌"
+        ],
+        "timeline_title": "6 週計劃流程",
+        "timeline": [
+          {
+            "week": "第 1 週",
+            "title": "評估",
+            "desc": "初次評估與身體量測，建立初始檔案。"
+          },
+          {
+            "week": "第 2–3 週",
+            "title": "代謝啟動",
+            "desc": "客製化營養與代謝調整。"
+          },
+          {
+            "week": "第 4–5 週",
+            "title": "形體雕塑",
+            "desc": "療程施作與進度追蹤。"
+          },
+          {
+            "week": "第 6 週",
+            "title": "結果鞏固",
+            "desc": "最終成果與習慣建立。"
+          }
+        ]
+      },
+      "partner": {
+        "title": "合作夥伴方案",
+        "intro": "METS 可完美嵌入現有服務，提供高毛利、可複製的代謝管理方案。",
+        "industry_table": {
+          "headers": ["產業類型", "現有服務", "METS 內調價值", "轉型定位"],
+          "rows": [
+            ["美容院", "儀器爆脂、淋巴引流", "解決廢物滯留，讓纖體效果翻倍", "纖體管理中心"],
+            ["健身中心", "重訓、HIIT 燃脂", "穩定血糖波動，強化增肌體態", "體態轉型中心"],
+            ["瑜伽教練", "核心訓練、拉筋伸展", "消除內臟脂肪與發炎，提升排毒", "內在健康中心"]
+          ]
+        },
+        "profit_title": "合作獲利模型（示例）",
+        "profit_model": {
+          "program_fee": "HK$ 8,880",
+          "product_cost": "HK$ 2,108",
+          "partner_profit": "HK$ 4,200",
+          "consultant_share": "HK$ 2,500",
+          "notes": "含 6 週代謝管理 + 6 次纖體療程；產品為套組 + GC x1 + Proflex x3 等。"
+        },
+        "profit_split": [
+          "固定產品成本約 23.93%",
+          "美容院利潤約 47.68%",
+          "營養顧問分成約 28.38%"
+        ],
+        "advantages": [
+          "科學實證：度身、體重、影像紀錄，數據說話",
+          "雙軌並行：內調外塑同步，效果超越單一療程",
+          "不反彈保障：穩定血糖、鎖住肌肉、腸道排毒",
+          "即時高利潤：建立長期被動收益來源"
+        ],
+        "certification_title": "教育培訓與系統複製",
+        "certification": "培訓加盟商職員成為「認證 METS 代謝管理師」，通過考核後頒發證書與店鋪授權。"
+      },
+      "faq": {
+        "title": "常見問題",
+        "items": [
+          {
+            "q": "方案需要多久見效？",
+            "a": "完整週期為 6 週，包含初始評估與對比報告。"
+          },
+          {
+            "q": "哪些產業最適合導入？",
+            "a": "美容院、健身中心、瑜伽教練等外塑服務業態。"
+          },
+          {
+            "q": "需要額外設備嗎？",
+            "a": "不需要大幅改裝，可直接嵌入現有服務流程。"
+          },
+          {
+            "q": "如何證明成果？",
+            "a": "以血液指標、體重、影像等形成前後對比報告。"
+          },
+          {
+            "q": "是否提供培訓與支持？",
+            "a": "提供培訓、流程 SOP 與營養顧問支持。"
+          }
+        ]
+      },
+      "contact": {
+        "title": "聯絡我們",
+        "subtitle": "留下您的資料，我們將安排一對一商業對接。",
+        "form": {
+          "name": "姓名",
+          "email": "電子郵件",
+          "phone": "電話",
+          "message": "需求說明",
+          "submit": "送出表單"
+        },
+        "consent": "送出即表示同意我們與您聯繫。"
+      },
+      "disclaimer": "本網站內容僅供健康管理與教育參考，非醫療建議；實際成效因個體差異而異。"
+    },
+    "en": {
+      "nav": {
+        "home": "Home",
+        "program": "Program",
+        "partner": "Partners",
+        "faq": "FAQ",
+        "contact": "Contact"
+      },
+      "cta": {
+        "primary": "Book a 1-on-1 Consultation",
+        "secondary": "Explore Partnership"
+      },
+      "home": {
+        "hero_title": "METS Metabolic Remodeling System",
+        "hero_subtitle": "A science-first, data-validated 6-week metabolic program for beauty, fitness, and yoga operators.",
+        "highlights": [
+          {
+            "title": "Four SOP Modules",
+            "desc": "M/E/T/S framework from metabolic activation to data validation."
+          },
+          {
+            "title": "Dual-Track Outcomes",
+            "desc": "Internal regulation + external sculpting delivers 1 + 1 > 2 results."
+          },
+          {
+            "title": "6-Week Proof",
+            "desc": "Baseline assessment plus week-6 comparison report for measurable outcomes."
+          }
+        ]
+      },
+      "program": {
+        "title": "Program Overview",
+        "intro": "METS is built on metabolic syndrome science and provides standardized workflows and nutrition protocols to deliver measurable transformation in 6 weeks.",
+        "modules": [
+          {
+            "key": "M",
+            "title": "Metabolic Reset",
+            "desc": "Stabilize blood sugar and shift into fat-burning mode."
+          },
+          {
+            "key": "E",
+            "title": "Essential Nutrition",
+            "desc": "Targeted nutrition to support cellular repair."
+          },
+          {
+            "key": "T",
+            "title": "Timing Control",
+            "desc": "Circadian-based timing, with first intake within 1 hour of waking."
+          },
+          {
+            "key": "S",
+            "title": "Science Validation",
+            "desc": "Medical-grade assessments and before/after comparison reports."
+          }
+        ],
+        "data_proof": [
+          "Baseline blood markers (e.g., metabolic indices and liver markers)",
+          "Week-6 comparison report to quantify change",
+          "Standardized intake and daily progress tracking"
+        ],
+        "product_title": "Professional Nutrition Modules",
+        "product_list": [
+          "R3 fiber starter set",
+          "GC Control (glucose support)",
+          "Proflex protein",
+          "Vital multivitamins",
+          "Probiotic support"
+        ],
+        "timeline_title": "6-Week Journey",
+        "timeline": [
+          {
+            "week": "Week 1",
+            "title": "Assessment",
+            "desc": "Initial evaluation and baseline measurements."
+          },
+          {
+            "week": "Weeks 2–3",
+            "title": "Metabolic Activation",
+            "desc": "Customized nutrition and metabolic adjustments."
+          },
+          {
+            "week": "Weeks 4–5",
+            "title": "Body Sculpting",
+            "desc": "Treatment delivery and progress tracking."
+          },
+          {
+            "week": "Week 6",
+            "title": "Consolidation",
+            "desc": "Results review and habit building."
+          }
+        ]
+      },
+      "partner": {
+        "title": "Partnership Model",
+        "intro": "METS integrates into existing services and unlocks high-margin, repeatable metabolic management programs.",
+        "industry_table": {
+          "headers": ["Industry", "Current Services", "METS Added Value", "Positioning"],
+          "rows": [
+            ["Beauty Clinics", "Slimming devices, lymphatic drainage", "Reduce waste retention and amplify results", "Body shaping center"],
+            ["Fitness Centers", "Strength, HIIT fat loss", "Stabilize blood sugar, enhance physique", "Body transformation center"],
+            ["Yoga Coaches", "Core training, mobility", "Reduce visceral fat and inflammation", "Inner health center"]
+          ]
+        },
+        "profit_title": "Revenue Model (Example)",
+        "profit_model": {
+          "program_fee": "HK$ 8,880",
+          "product_cost": "HK$ 2,108",
+          "partner_profit": "HK$ 4,200",
+          "consultant_share": "HK$ 2,500",
+          "notes": "Includes 6-week metabolic management + 6 sculpting sessions; products include starter set + GC x1 + Proflex x3."
+        },
+        "profit_split": [
+          "Product cost ~23.93%",
+          "Partner margin ~47.68%",
+          "Consultant share ~28.38%"
+        ],
+        "advantages": [
+          "Scientific evidence: measurements, weight, and photo records",
+          "Dual-track: internal regulation + external sculpting",
+          "No-rebound approach with stable blood sugar and gut support",
+          "Immediate profitability with long-term recurring revenue"
+        ],
+        "certification_title": "Training & Certification",
+        "certification": "Train staff as certified METS metabolic managers, complete assessments, and receive official authorization."
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How long is the program?",
+            "a": "The complete cycle runs 6 weeks with baseline and comparison reports."
+          },
+          {
+            "q": "Which industries are the best fit?",
+            "a": "Beauty clinics, fitness centers, and yoga providers with external shaping services."
+          },
+          {
+            "q": "Do we need new equipment?",
+            "a": "No major equipment changes are required; it integrates into existing workflows."
+          },
+          {
+            "q": "How are outcomes validated?",
+            "a": "By comparing blood markers, weight, and imaging records pre/post program."
+          },
+          {
+            "q": "Is training provided?",
+            "a": "Yes, we provide training, SOPs, and nutrition consultant support."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Contact Us",
+        "subtitle": "Leave your details and we will arrange a 1-on-1 business consultation.",
+        "form": {
+          "name": "Full name",
+          "email": "Email",
+          "phone": "Phone",
+          "message": "Your needs",
+          "submit": "Send"
+        },
+        "consent": "By submitting, you agree to be contacted by our team."
+      },
+      "disclaimer": "This site is for wellness education only and does not provide medical advice. Results vary by individual."
+    }
+  }
+}

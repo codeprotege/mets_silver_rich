@@ -1,0 +1,28 @@
+---
+import { buildHref } from "../utils/lang.js";
+
+const { lang, nav, brand, cta, currentPath } = Astro.props;
+const otherLang = lang === "en" ? "zh" : "en";
+const switchHref = buildHref(currentPath || "/", otherLang);
+const links = [
+  { label: nav.home, path: "/" },
+  { label: nav.program, path: "/program" },
+  { label: nav.partner, path: "/partner" },
+  { label: nav.faq, path: "/faq" },
+  { label: nav.contact, path: "/contact" }
+];
+---
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand">{brand}</div>
+    <nav class="nav">
+      {links.map((link) => (
+        <a href={buildHref(link.path, lang)}>{link.label}</a>
+      ))}
+      <a class="lang-toggle" href={switchHref}>
+        {otherLang === "en" ? "EN" : "繁"}
+      </a>
+      <a class="button" href={buildHref("/contact", lang)}>{cta}</a>
+    </nav>
+  </div>
+</header>

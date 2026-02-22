@@ -1,0 +1,13 @@
+---
+const { disclaimer, placeholders, brand, lang } = Astro.props;
+const contactLabel = lang === "zh" ? "聯絡資訊" : "Contact";
+const locationLabel = lang === "zh" ? "地區" : "Location";
+---
+<footer class="footer">
+  <div class="container footer-grid">
+    <strong>{brand}</strong>
+    <div>{contactLabel}: {placeholders.email} · {placeholders.phone}</div>
+    <div>{locationLabel}: {placeholders.city}</div>
+    <div class="notice">{disclaimer}</div>
+  </div>
+</footer>

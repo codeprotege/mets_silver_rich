@@ -1,0 +1,63 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import content from "../content/site-copy.json";
+import { getLang } from "../utils/lang.js";
+
+const lang = getLang(Astro.url);
+const t = content.content[lang];
+---
+<BaseLayout title={t.program.title}>
+  <section class="section">
+    <div class="container">
+      <h2>{t.program.title}</h2>
+      <p class="lead">{t.program.intro}</p>
+      <div class="grid cols-2" style="margin-top: 24px;">
+        {t.program.modules.map((module) => (
+          <div class="card">
+            <span class="badge">{module.key}</span>
+            <h3>{module.title}</h3>
+            <p>{module.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{lang === "zh" ? "數據化管理" : "Data Validation"}</h2>
+      <ul class="list">
+        {t.program.data_proof.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{t.program.product_title}</h2>
+      <div class="grid cols-2" style="margin-top: 16px;">
+        {t.program.product_list.map((item) => (
+          <div class="card">
+            <p>{item}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{t.program.timeline_title}</h2>
+      <div class="timeline" style="margin-top: 16px;">
+        {t.program.timeline.map((step) => (
+          <div class="timeline-item">
+            <strong>{step.week} · {step.title}</strong>
+            <p>{step.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

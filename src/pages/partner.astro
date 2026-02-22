@@ -1,0 +1,79 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import content from "../content/site-copy.json";
+import { getLang } from "../utils/lang.js";
+
+const lang = getLang(Astro.url);
+const t = content.content[lang];
+const profit = t.partner.profit_model;
+---
+<BaseLayout title={t.partner.title}>
+  <section class="section">
+    <div class="container">
+      <h2>{t.partner.title}</h2>
+      <p class="lead">{t.partner.intro}</p>
+      <table class="table">
+        <thead>
+          <tr>
+            {t.partner.industry_table.headers.map((header) => (
+              <th>{header}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {t.partner.industry_table.rows.map((row) => (
+            <tr>
+              {row.map((cell) => (
+                <td>{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{t.partner.profit_title}</h2>
+      <div class="grid cols-2" style="margin-top: 16px;">
+        <div class="card">
+          <h3>{lang === "zh" ? "方案總收費" : "Program Fee"}</h3>
+          <p>{profit.program_fee}</p>
+          <p>{profit.notes}</p>
+        </div>
+        <div class="card">
+          <h3>{lang === "zh" ? "成本與利潤" : "Cost & Margin"}</h3>
+          <p>{lang === "zh" ? "固定產品成本" : "Product cost"}: {profit.product_cost}</p>
+          <p>{lang === "zh" ? "合作方利潤" : "Partner profit"}: {profit.partner_profit}</p>
+          <p>{lang === "zh" ? "顧問分成" : "Consultant share"}: {profit.consultant_share}</p>
+        </div>
+      </div>
+      <ul class="list">
+        {t.partner.profit_split.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{lang === "zh" ? "核心競爭優勢" : "Key Advantages"}</h2>
+      <div class="grid cols-2" style="margin-top: 16px;">
+        {t.partner.advantages.map((item) => (
+          <div class="card">
+            <p>{item}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{t.partner.certification_title}</h2>
+      <p class="lead">{t.partner.certification}</p>
+    </div>
+  </section>
+</BaseLayout>

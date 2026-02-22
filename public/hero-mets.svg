@@ -1,0 +1,36 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F8FB"/>
+      <stop offset="55%" stop-color="#EEF1FF"/>
+      <stop offset="100%" stop-color="#EAF7F2"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(1100 220) rotate(120) scale(520 420)">
+      <stop offset="0%" stop-color="#8A7CFF" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#8A7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo2" cx="0" cy="0" r="1" gradientTransform="translate(360 620) rotate(120) scale(520 420)">
+      <stop offset="0%" stop-color="#7BDCC2" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#7BDCC2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#halo)"/>
+  <rect width="1600" height="900" fill="url(#halo2)"/>
+  <g opacity="0.75">
+    <rect x="160" y="160" width="560" height="360" rx="36" fill="white"/>
+    <rect x="220" y="220" width="220" height="140" rx="18" fill="#8A7CFF" opacity="0.25"/>
+    <rect x="470" y="260" width="200" height="120" rx="18" fill="#7BDCC2" opacity="0.3"/>
+    <circle cx="620" cy="220" r="54" fill="#F7B6D2" opacity="0.25"/>
+    <rect x="240" y="390" width="360" height="12" rx="6" fill="#10131A" opacity="0.12"/>
+    <rect x="240" y="415" width="260" height="12" rx="6" fill="#10131A" opacity="0.1"/>
+  </g>
+  <g opacity="0.7">
+    <rect x="880" y="280" width="520" height="320" rx="36" fill="white"/>
+    <path d="M950 450 L1020 450 L1045 410 L1070 490 L1100 430 L1125 450 L1200 450" stroke="#8A7CFF" stroke-width="6" stroke-linecap="round"/>
+    <rect x="940" y="330" width="180" height="16" rx="8" fill="#10131A" opacity="0.12"/>
+    <rect x="940" y="360" width="260" height="16" rx="8" fill="#10131A" opacity="0.08"/>
+  </g>
+  <text x="220" y="330" fill="#10131A" font-family="Sora, Arial, sans-serif" font-size="34" font-weight="600" opacity="0.7">METS</text>
+  <text x="220" y="365" fill="#10131A" font-family="Sora, Arial, sans-serif" font-size="14" opacity="0.5">Metabolic Scientific Management</text>
+</svg>

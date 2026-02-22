@@ -1,0 +1,16 @@
+# build
+node_modules/
+dist/
+
+# misc
+.DS_Store
+.astro/
+
+# unrelated repo files
+AGENTS.md
+RUST_core/
+projectFiles/
+schema/
+astro.config.mjs
+tsconfig.json
+package-lock.json

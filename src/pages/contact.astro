@@ -1,0 +1,34 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import content from "../content/site-copy.json";
+import { getLang } from "../utils/lang.js";
+
+const lang = getLang(Astro.url);
+const t = content.content[lang];
+const placeholders = content.placeholders;
+const mailto = `mailto:${placeholders.email}`;
+---
+<BaseLayout title={t.contact.title}>
+  <section class="section">
+    <div class="container">
+      <h2>{t.contact.title}</h2>
+      <p class="lead">{t.contact.subtitle}</p>
+      <div class="grid cols-2" style="margin-top: 24px;">
+        <form class="form" action={mailto} method="post" enctype="text/plain">
+          <input class="input" name="name" placeholder={t.contact.form.name} required />
+          <input class="input" type="email" name="email" placeholder={t.contact.form.email} required />
+          <input class="input" name="phone" placeholder={t.contact.form.phone} />
+          <textarea class="textarea" name="message" placeholder={t.contact.form.message}></textarea>
+          <button class="button" type="submit">{t.contact.form.submit}</button>
+          <div class="notice">{t.contact.consent}</div>
+        </form>
+        <div class="card">
+          <h3>{lang === "zh" ? "聯絡資訊" : "Contact Details"}</h3>
+          <p>{placeholders.email}</p>
+          <p>{placeholders.phone}</p>
+          <p>{placeholders.city}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
